@@ -1,6 +1,0 @@
-target/
-.env
-uploads/
-*.log
-.idea/
-*.iml

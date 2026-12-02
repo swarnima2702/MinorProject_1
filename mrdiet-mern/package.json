@@ -1,0 +1,29 @@
+{
+  "name": "mrdiet",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Mr. Diet — MERN stack (MongoDB, Express, React, Node.js)",
+  "type": "module",
+  "main": "server.js",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c green,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "node server.js",
+    "test": "npm test -w server",
+    "lint": "npm run lint -w client",
+    "seed": "npm run seed -w server",
+    "make-admin": "npm run make-admin -w server --",
+    "migrate:mysql": "npm run migrate:mysql -w server --",
+    "build:demo": "npm run build:demo -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
